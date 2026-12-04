@@ -3,7 +3,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "swift-institute",
+    name: "documentation",
     platforms: [
         .macOS(.v27),
         .iOS(.v27),
@@ -12,10 +12,10 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "Swift Institute", targets: ["Swift Institute"])
+        .library(name: "Documentation", targets: ["Documentation"])
     ],
     targets: [
-        .target(name: "Swift Institute")
+        .target(name: "Documentation")
     ],
     swiftLanguageModes: [.v6]
 )
